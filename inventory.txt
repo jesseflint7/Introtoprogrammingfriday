@@ -1,0 +1,41 @@
+Fertilizer:
+10-10-10: 50
+17-6-15: 25
+16-16-16: 80
+46-0-0: 10
+Pesticides:
+Avid: 64
+Azatin: 250
+Suffoil: 600
+Safari: 300
+Overture: 200
+Talstar: 100
+Main Spring: 500
+Pots:
+2 inch: 1000
+4 inch: 10000
+6 inch: 10000
+8 inch: 100
+10 inch: 100
+12 inch: 5000
+Acids:
+Phosphoric Acid: 200
+Sulfuric Acid: 100
+Hydrochloric Acid: 50
+Hydrogen Peroxide: 100
+Muriatic Acid: 50
+Boxes:
+Code 1: 10000
+Code 2: 12000
+Code 2T: 500
+Code 3: 8000
+Miscellaneous:
+Gloves Small: 200
+Gloves Medium: 200
+Gloves Large: 200
+Goggles: 50
+Masks: 10
+Tags: 10000
+12 inch Stakes: 1000
+18 inch Stakes: 1000
+Pallet Wrap: 100
