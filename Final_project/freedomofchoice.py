@@ -15,7 +15,8 @@ while True:
     if choice=="reset":
         continue
     elif choice=="check":
-        category=input("What category would you like to check? Fertilizer, Pesticides, Pots, Acids, Boxes, Miscellaneous: ").title()
+        categories =", ".join(inventory.keys())
+        category=input(f"What category would you like to check? {categories}: ").strip().title()
         if category in inventory:
             print(f"Inventory for {category}:")
             for item, quantity in inventory[category]:
